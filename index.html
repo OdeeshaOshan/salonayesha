@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saloon Ayesha — timeless bridal hair, radiant makeup, and thoughtful beauty for your most meaningful moments.">
+    <title>Saloon Ayesha — Bridal & Beauty</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="salon.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="min-h-screen overflow-x-hidden bg-[#faf8f4] font-sans text-[#393c31] selection:bg-[#d7ddca]">
+    <div class="bg-[#e8eadd] px-4 py-2.5 text-center text-xs tracking-widest">A little beauty. A lot of you. — Now welcoming 2026 / 2027 brides</div>
+    <header class="mx-auto flex max-w-[1440px] items-center justify-between border-b border-[#deded3] px-6 py-5 md:px-12 lg:px-20">
+      <a href="#" aria-label="Saloon Ayesha home" class="salon-brand"><img src="images/saloon-ayesha-logo.png" alt="Saloon Ayesha" width="182" height="85" class="salon-logo"></a>
+      <nav aria-label="Main navigation" class="hidden items-center gap-9 text-sm md:flex">
+        <a href="#about" class="py-3 hover:underline">Our story</a>
+        <a href="#services" class="py-3 hover:underline">The beauty menu</a>
+        <a href="#brides" class="py-3 hover:underline">Our brides</a>
+        <button data-book class="min-h-11 border border-[#777e65] px-5 text-xs tracking-widest hover:bg-[#e8eadd]">LET’S MEET ↗</button>
+      </nav>
+      <button id="menu-toggle" aria-label="Toggle navigation" aria-controls="mobile-menu" aria-expanded="false" class="min-h-11 px-3 text-sm md:hidden">Menu ☰</button>
+    </header>
+    <nav id="mobile-menu" aria-label="Mobile navigation" hidden class="border-b border-[#deded3] px-6 py-4 md:hidden">
+      <a href="#about" class="block py-3">Our story</a>
+      <a href="#services" class="block py-3">The beauty menu</a>
+      <a href="#brides" class="block py-3">Our brides</a>
+      <button data-book class="min-h-11 text-left">Book a consultation →</button>
+    </nav>
+    <main>
+      <section class="mx-auto grid max-w-[1440px] items-center gap-12 px-6 pb-16 pt-12 md:grid-cols-2 md:gap-10 md:px-12 lg:gap-20 lg:px-20">
+        <div class="py-4 md:py-8">
+          <p class="mb-7 text-xs tracking-[0.2em]">— FOR YOUR MOST BEAUTIFUL MOMENTS</p>
+          <h1 class="font-serif text-[65px] leading-[1.02] tracking-[-2.8px] lg:text-[90px]">Still you.<br>Just a little<br><em class="text-[#71795c]">more radiant.</em></h1>
+          <p class="mt-7 max-w-[365px] text-sm leading-7 text-[#66695c]">Timeless bridal beauty, thoughtfully created around you. Because the most beautiful thing you can wear is feeling like yourself.</p>
+          <button data-book class="mt-8 min-h-13 bg-[#65704f] px-7 text-xs tracking-widest text-white hover:bg-[#535e42] focus-visible:ring-2 focus-visible:ring-[#39452c] focus-visible:ring-offset-4">BEGIN YOUR BRIDAL JOURNEY <span class="ml-4" aria-hidden="true">→</span></button>
+          <div class="mt-9 flex items-center gap-3">
+            <div class="flex -space-x-2">
+              <img src="images/bride-in-pink.jpg" alt="Bride with rose-toned makeup" class="h-9 w-9 rounded-full border-2 border-[#faf8f4] object-cover">
+              <img src="images/bride-white-bouquet.jpg" alt="Bride with a white floral bouquet" class="h-9 w-9 rounded-full border-2 border-[#faf8f4] object-cover">
+              <img src="images/salon-bridal-preparation.jpg" alt="Bridal styling at Saloon Ayesha" class="h-9 w-9 rounded-full border-2 border-[#faf8f4] object-cover">
+            </div>
+            <div><p class="text-xs tracking-widest text-[#65704f]" aria-label="5 out of 5 stars">★★★★★</p><p class="mt-1 text-xs text-[#686b5d]">Bridal beauty by Saloon Ayesha</p></div>
+          </div>
+        </div>
+        <div class="relative mx-auto w-full max-w-[540px] pb-5 pr-5">
+          <div class="absolute bottom-0 left-5 right-0 top-8 rounded-t-full border border-[#b9bdab]" aria-hidden="true"></div>
+          <img src="images/bride-in-pink.jpg" alt="Bride in a pink embroidered saree with floral hair styling and a colorful bouquet" width="886" height="1280" class="relative h-[480px] w-full rounded-t-full object-cover object-[50%_38%] md:h-[565px] lg:h-[625px]">
+          <div class="absolute -left-4 bottom-14 flex h-32 w-32 -rotate-12 flex-col items-center justify-center rounded-full border border-[#d6d7c8] bg-[#f5f3e9] text-center md:-left-8"><span class="text-xs tracking-wider">MADE TO FEEL</span><span class="my-1 font-serif text-3xl italic">like you</span><span class="text-xs">ONLY MORE MAGIC</span></div>
+        </div>
+      </section>
+      <div class="flex flex-wrap justify-center gap-x-14 gap-y-3 border-y border-[#deded3] bg-[#f0f0e7] px-6 py-5 text-xs tracking-widest"><span>YOU, AT YOUR MOST YOU</span><span>✧ THOUGHTFUL LITTLE DETAILS</span><span>✧ BEAUTY THAT FEELS EFFORTLESS</span></div>
+      <section id="services" class="mx-auto max-w-[1440px] scroll-mt-8 px-6 py-20 md:px-12 lg:px-20">
+        <div class="mb-10 flex flex-wrap items-end justify-between gap-5"><div><p class="mb-3 text-xs tracking-widest text-[#65704f]">A LITTLE CARE. A LITTLE ARTISTRY.</p><h2 class="font-serif text-4xl md:text-5xl">Your moment. <em>Our magic.</em></h2></div><p class="max-w-[300px] text-sm leading-6 text-[#696c5e]">From the first happy yes to the final finishing touch, we’re here for it all.</p></div>
+        <div class="grid gap-8 md:grid-cols-3">
+          <article class="border-t border-[#c9ccbc] pt-5">
+            <div class="mb-5 flex justify-between text-xs"><span>01</span><span>From $250</span></div>
+            <h3 class="font-serif text-3xl">Bridal beauty</h3><p class="mt-2 font-serif text-xl italic text-[#65704f]">Your most beautiful chapter.</p>
+            <p class="mt-4 min-h-[84px] text-sm leading-7 text-[#696c5e]">Considered makeup, timeless hair, and those little finishing touches. A completely personal look for your once-in-a-lifetime day.</p>
+            <button data-book="Bridal beauty" class="mt-5 flex min-h-11 w-full items-center justify-between border-b border-[#c9ccbc] pb-3 text-xs tracking-widest">EXPLORE BRIDAL <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="border-t border-[#c9ccbc] pt-5">
+            <div class="mb-5 flex justify-between text-xs"><span>02</span><span>From $95</span></div>
+            <h3 class="font-serif text-3xl">Hair artistry</h3><p class="mt-2 font-serif text-xl italic text-[#65704f]">Effortless, from every angle.</p>
+            <p class="mt-4 min-h-[84px] text-sm leading-7 text-[#696c5e]">From softly undone waves to a sculptural updo, discover beautiful hair that feels completely, unmistakably you.</p>
+            <button data-book="Hair artistry" class="mt-5 flex min-h-11 w-full items-center justify-between border-b border-[#c9ccbc] pb-3 text-xs tracking-widest">EXPLORE HAIR <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="border-t border-[#c9ccbc] pt-5">
+            <div class="mb-5 flex justify-between text-xs"><span>03</span><span>From $120</span></div>
+            <h3 class="font-serif text-3xl">Occasion makeup</h3><p class="mt-2 font-serif text-xl italic text-[#65704f]">A little reason to feel extraordinary.</p>
+            <p class="mt-4 min-h-[84px] text-sm leading-7 text-[#696c5e]">Radiant skin and thoughtfully chosen details for celebrations, special evenings, and all of life’s lovely moments.</p>
+            <button data-book="Occasion makeup" class="mt-5 flex min-h-11 w-full items-center justify-between border-b border-[#c9ccbc] pb-3 text-xs tracking-widest">EXPLORE MAKEUP <span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+      </section>
+      <section id="about" class="grid items-center bg-[#e9ecdf] md:grid-cols-2">
+        <div class="relative h-[390px] overflow-hidden md:h-[510px]"><img src="images/salon-bridal-preparation.jpg" alt="Bride in a white gown with a polished low bun, photographed inside Saloon Ayesha" loading="lazy" class="salon-story-photo h-full w-full object-cover"><span class="absolute bottom-7 left-7 bg-[#faf8f4] px-5 py-3 font-serif text-2xl italic">Beauty, with a personal touch.</span></div>
+        <div class="max-w-[600px] px-7 py-14 md:px-12 lg:px-20"><p class="mb-5 text-xs tracking-widest">WELCOME TO SALOON AYESHA</p><h2 class="font-serif text-4xl leading-tight md:text-5xl">More than a salon.<br><em>Your little sanctuary.</em></h2><p class="mt-6 text-sm leading-7 text-[#626951]">We believe beauty should feel as good as it looks. A slow morning, a warm welcome, and someone who really listens. That’s the Ayesha way.</p><p class="mt-4 text-sm leading-7 text-[#626951]">Specializing in bridal hair and makeup, we bring a calm presence, a thoughtful eye, and a whole lot of heart to your most meaningful moments.</p><button data-book class="mt-6 min-h-11 border-b border-[#899078] text-xs tracking-widest">LET’S GET TO KNOW YOU <span class="ml-4" aria-hidden="true">→</span></button></div>
+      </section>
+      <section id="brides" class="mx-auto max-w-[1440px] px-6 py-20 md:px-12 lg:px-20">
+        <div class="mb-9 flex flex-wrap items-end justify-between gap-6"><div><p class="mb-3 text-xs tracking-widest text-[#65704f]">A LITTLE INSPIRATION</p><h2 class="font-serif text-4xl md:text-5xl">The Ayesha <em>kind of beautiful.</em></h2></div><div aria-label="Filter beauty inspiration" class="flex gap-5">
+          <button data-filter="All" aria-pressed="true" class="min-h-11 border-b border-[#65704f] px-1 text-sm aria-pressed:border-[#65704f]">All</button>
+          <button data-filter="Bridal" aria-pressed="false" class="min-h-11 border-b border-transparent px-1 text-sm aria-pressed:border-[#65704f]">Bridal</button>
+          <button data-filter="Bridal party" aria-pressed="false" class="min-h-11 border-b border-transparent px-1 text-sm aria-pressed:border-[#65704f]">Bridal party</button>
+        </div></div>
+        <div class="bridal-gallery grid gap-7 md:grid-cols-3">
+          <article data-category="Bridal"><img src="images/bride-in-pink.jpg" alt="Bride wearing a pink embroidered saree, floral hair accessories, and gold earrings" width="886" height="1280" loading="lazy"><div class="mt-4 flex items-center justify-between gap-2"><h3 class="font-serif text-2xl">Pretty in pink</h3><span class="text-xs">Bridal</span></div></article>
+          <article data-category="Bridal"><img src="images/bride-white-bouquet.jpg" alt="Bride in a white gown holding a bouquet of white roses against a green garden" width="763" height="1141" loading="lazy"><div class="mt-4 flex items-center justify-between gap-2"><h3 class="font-serif text-2xl">A softer kind of romance</h3><span class="text-xs">Bridal</span></div></article>
+          <article data-category="Bridal party"><img src="images/bridal-party-purple.jpg" alt="Bride in ivory surrounded by bridesmaids and flower girls wearing purple dresses" width="692" height="1040" loading="lazy"><div class="mt-4 flex items-center justify-between gap-2"><h3 class="font-serif text-2xl">Her beautiful circle</h3><span class="text-xs">Bridal party</span></div></article>
+          <article data-category="Bridal"><img src="images/salon-bridal-preparation.jpg" alt="Bride with an elegant updo and white gown holding her bouquet inside the salon" width="960" height="1280" loading="lazy"><div class="mt-4 flex items-center justify-between gap-2"><h3 class="font-serif text-2xl">The finishing touches</h3><span class="text-xs">Bridal</span></div></article>
+          <article data-category="Bridal"><img src="images/wedding-story-collage.jpg" alt="Four-photo wedding collage showing a couple in traditional white and silver wedding attire and a burgundy bridal look" width="960" height="1201" loading="lazy"><div class="mt-4 flex items-center justify-between gap-2"><h3 class="font-serif text-2xl">One love, a beautiful story</h3><span class="text-xs">Bridal</span></div></article>
+        </div>
+        <p id="gallery-status" role="status" class="mt-5 text-xs text-[#626951]">Showing 5 beauty looks</p>
+      </section>
+      <section class="border-y border-[#deded3] px-6 py-16 text-center"><p class="mb-5 text-sm tracking-widest text-[#65704f]" aria-label="5 out of 5 stars">★★★★★</p><blockquote class="mx-auto max-w-3xl font-serif text-3xl leading-snug md:text-4xl">“I didn’t want to look like someone else on my wedding day. I just wanted to feel like the <em class="text-[#65704f]">best version of me.</em>”</blockquote><p class="mt-6 text-xs tracking-widest">THE FEELING WE CREATE FOR EVERY BRIDE</p></section>
+      <section id="consultation" class="mx-auto max-w-3xl scroll-mt-8 px-6 py-20 text-center">
+        <p class="mb-4 text-xs tracking-widest text-[#65704f]">YOUR BEAUTIFUL CHAPTER STARTS HERE</p><h2 class="font-serif text-5xl">Let’s make a little <em>magic.</em></h2><p class="mx-auto mt-5 max-w-md text-sm leading-7 text-[#696c5e]">Tell us a little about your day, your dreams, and the way you want to feel. We’ll take it from there.</p>
+        <button id="form-opener" data-book class="mt-7 min-h-13 bg-[#65704f] px-7 text-xs tracking-widest text-white hover:bg-[#535e42]">LET’S TALK BEAUTY →</button>
+        <form id="consultation-form" hidden class="mt-8 text-left">
+          <div class="grid gap-5 md:grid-cols-2">
+            <label class="text-sm">Your name<input required name="name" autocomplete="name" placeholder="Full name" class="mt-2 min-h-12 w-full border border-[#b8bdab] bg-transparent px-4 focus-visible:outline-[#65704f]"></label>
+            <label class="text-sm">Email address<input required name="email" type="email" autocomplete="email" placeholder="you@example.com" class="mt-2 min-h-12 w-full border border-[#b8bdab] bg-transparent px-4 focus-visible:outline-[#65704f]"></label>
+            <label class="text-sm">Your occasion date<input required name="date" type="date" class="mt-2 min-h-12 w-full border border-[#b8bdab] bg-transparent px-4 focus-visible:outline-[#65704f]"></label>
+            <label class="text-sm">A little beauty for<select name="service" class="mt-2 min-h-12 w-full border border-[#b8bdab] bg-[#faf8f4] px-4 focus-visible:outline-[#65704f]"><option>Bridal beauty</option><option>Hair artistry</option><option>Occasion makeup</option></select></label>
+            <label class="text-sm md:col-span-2">Tell us what you’re dreaming of<textarea name="message" rows="3" placeholder="The look, the location, the little details…" class="mt-2 w-full border border-[#b8bdab] bg-transparent p-4 focus-visible:outline-[#65704f]"></textarea></label>
+            <p class="text-xs leading-5 text-[#696c5e] md:col-span-2">Preview enquiry only. Saved locally on your device, not sent to a salon.</p>
+            <button type="submit" class="min-h-13 bg-[#65704f] px-6 text-xs tracking-widest text-white hover:bg-[#535e42] md:col-span-2">SAVE MY CONSULTATION ENQUIRY →</button>
+          </div>
+        </form>
+        <div id="confirmation" hidden role="status" tabindex="-1" class="mt-8 border border-[#c9ccbc] bg-[#edf0e5] p-8">
+          <h3 class="font-serif text-3xl">A beautiful beginning.</h3><p id="confirmation-message" class="mt-3 text-sm leading-6"></p><button id="another-enquiry" class="mt-4 min-h-11 underline underline-offset-4">Create another enquiry</button>
+        </div>
+      </section>
+      <section id="contact" class="salon-contact" aria-labelledby="contact-heading">
+        <div class="salon-contact-inner">
+          <div>
+            <p class="contact-eyebrow">A WARM WELCOME AWAITS</p>
+            <h2 id="contact-heading">Let’s get <em>in touch.</em></h2>
+            <p class="contact-description">A question, a bridal dream, or a little beauty advice. We’d love to hear from you.</p>
+          </div>
+          <div class="contact-details">
+            <div>
+              <h3>Call or WhatsApp</h3>
+              <a class="contact-number" href="tel:+94711070894" aria-label="Call Saloon Ayesha at +94 71 107 0894">+94 71 107 0894</a>
+              <div class="contact-actions">
+                <a href="tel:+94711070894">Call the salon <span aria-hidden="true">↗</span></a>
+                <a href="https://wa.me/94711070894" target="_blank" rel="noopener noreferrer" aria-label="Chat with Saloon Ayesha on WhatsApp (opens in a new tab)">WhatsApp us <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="contact-location">
+              <h3>Find your little sanctuary</h3>
+              <address>96/2, Kahatana, Henegama</address>
+              <a class="contact-map" href="https://www.google.com/maps/search/?api=1&amp;query=96%2F2%2C%20Kahatana%2C%20Henegama" target="_blank" rel="noopener noreferrer" aria-label="Search for 96/2, Kahatana, Henegama on Google Maps (opens in a new tab)">View address on Google Maps <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="border-t border-[#d9ddce] bg-[#e9ecdf] px-6 py-9 md:px-12 lg:px-20">
+      <div class="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-6"><a href="#" aria-label="Saloon Ayesha home" class="salon-brand"><img src="images/saloon-ayesha-logo.png" alt="Saloon Ayesha" width="182" height="85" loading="lazy" class="salon-logo"></a><p class="font-serif text-xl italic">For the bride. For the moment. For you.</p><a href="#services" class="flex min-h-11 items-center text-xs tracking-widest">EXPLORE THE BEAUTY MENU ↗</a></div>
+      <div class="mx-auto mt-7 flex max-w-[1280px] flex-wrap justify-between gap-3 border-t border-[#cbd1be] pt-5 text-xs text-[#626951]"><p>© <span id="year">2026</span> Saloon Ayesha</p><p>Thoughtfully made. Beautifully you.</p></div>
+      <div class="developer-credit">
+        <p>Designed &amp; developed by <a href="mailto:odishaoshan6@gmail.com" aria-label="Email ODworks, website developer"><strong>ODworks</strong></a></p>
+        <a href="mailto:odishaoshan6@gmail.com">odishaoshan6@gmail.com <span aria-hidden="true">↗</span></a>
+      </div>
+    </footer>
+  </body>
+</html>

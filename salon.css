@@ -1,0 +1,121 @@
+/* Standalone additions: no CSS libraries or build step required. */
+.salon-brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  flex-shrink: 0;
+}
+.salon-logo {
+  width: 182px;
+  height: 85px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.bridal-gallery article { min-width: 0; }
+.bridal-gallery article > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: contain;
+  background: #eeece3;
+}
+.salon-story-photo { object-position: center 30%; }
+[data-filter][aria-pressed="false"] { border-color: transparent; }
+[data-filter][aria-pressed="true"] { border-color: #65704f; }
+:where(a, button, input):focus-visible {
+  outline: 2px solid #65704f;
+  outline-offset: 4px;
+}
+[hidden] { display: none !important; }
+.salon-contact {
+  background: #f0f0e7;
+  border-top: 1px solid #deded3;
+  padding: 64px 24px;
+}
+.salon-contact-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  gap: 36px;
+}
+.salon-contact-inner > div { min-width: 0; }
+.contact-eyebrow {
+  font-size: 12px;
+  letter-spacing: .16em;
+  color: #65704f;
+  margin-bottom: 14px;
+}
+.salon-contact h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(36px, 4vw, 48px);
+  line-height: 1.15;
+}
+.contact-description {
+  max-width: 360px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: #626951;
+  margin-top: 18px;
+}
+.contact-details { display: grid; gap: 28px; }
+.contact-details h3 {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.contact-number {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 32px;
+}
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.contact-actions a, .contact-map {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.contact-actions a:hover, .contact-map:hover, .contact-number:hover { color: #4c5938; }
+.contact-location {
+  border-top: 1px solid #cbd1be;
+  padding-top: 24px;
+}
+.contact-location address { font-size: 16px; font-style: normal; line-height: 1.8; }
+.developer-credit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 24px;
+  max-width: 1280px;
+  margin: 24px auto 0;
+  padding-top: 16px;
+  border-top: 1px solid #cbd1be;
+  color: #535d45;
+  font-size: 14px;
+}
+.developer-credit a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+.developer-credit strong { font-weight: 600; letter-spacing: .03em; }
+.developer-credit a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 800px) {
+  .salon-contact { padding: 72px 48px; }
+  .salon-contact-inner { grid-template-columns: 1fr 1fr; gap: 64px; }
+}
+@media (min-width: 1024px) {
+  .salon-contact { padding: 80px; }
+}
+@media (max-width: 399px) {
+  .salon-logo { width: 150px; height: 70px; }
+}
